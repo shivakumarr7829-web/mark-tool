@@ -3,7 +3,7 @@
 def load_env(path=".env"):
     settings = {}
     with open(path) as handle:
-        for line in nandle:
+        for line in handle:
             line = line.strip()
             if not line or line.startswith("#"):
                  continue
